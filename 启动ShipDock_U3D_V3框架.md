@@ -1,5 +1,6 @@
 
 1、新建一个继承自 MonoBehaviour 的脚本
+
 2、在新建的脚本增加内置函数 Start()，在 Start() 方法添加启动框架的代码：
 `
     private void Start()
